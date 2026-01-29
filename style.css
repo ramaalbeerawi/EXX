@@ -1,0 +1,50 @@
+:root {
+    --gold: #d4af37;
+    --bg: #0a0a0a;
+    --card-bg: #121212;
+    --transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; cursor: none; }
+body { background: var(--bg); color: #fff; font-family: 'Cairo', sans-serif; overflow-x: hidden; }
+
+.cursor { width: 20px; height: 20px; border: 1px solid var(--gold); border-radius: 50%; position: fixed; pointer-events: none; z-index: 9999; }
+
+/* النافبار */
+.nav-bar { position: fixed; top: 0; width: 100%; padding: 30px 5%; z-index: 1000; backdrop-filter: blur(10px); border-bottom: 1px solid rgba(255,255,255,0.05); }
+.nav-inner { display: flex; justify-content: space-between; align-items: center; }
+.logo { font-size: 2rem; font-weight: 900; }
+.logo span { color: var(--gold); }
+.nav-links a { color: #888; text-decoration: none; margin: 0 20px; font-size: 0.9rem; }
+
+/* الهيرو */
+.hero-section { height: 100vh; display: flex; align-items: center; justify-content: center; position: relative; }
+.hero-bg-text { position: absolute; font-size: 25vw; font-weight: 900; opacity: 0.02; z-index: -1; }
+.main-title { font-size: 6rem; font-weight: 900; line-height: 1.1; text-align: center; }
+.main-title span { color: transparent; -webkit-text-stroke: 1px var(--gold); }
+
+/* الأزرار */
+.btn-prime { background: transparent; border: 1px solid var(--gold); color: #fff; padding: 20px 40px; transition: var(--transition); display: flex; align-items: center; gap: 15px; margin: 0 auto; }
+.btn-prime:hover { background: var(--gold); color: #000; }
+
+/* السلة (اليسار) */
+.side-drawer { position: fixed; left: -450px; top: 0; width: 450px; height: 100%; background: #000; z-index: 2000; padding: 40px; transition: var(--transition); border-right: 1px solid var(--gold); }
+.side-drawer.active { left: 0; }
+
+.close-btn-styled { background: none; border: 1px solid #333; color: #fff; font-size: 2rem; width: 50px; height: 50px; border-radius: 50%; cursor: pointer; transition: 0.3s; display: flex; align-items: center; justify-content: center; }
+.close-btn-styled:hover { border-color: var(--gold); color: var(--gold); transform: rotate(90deg); }
+
+.btn-checkout { width: 100%; background: var(--gold); color: #000; border: none; padding: 20px; font-weight: 900; font-size: 1.1rem; margin-top: 20px; transition: 0.3s; }
+.btn-checkout:hover { letter-spacing: 2px; background: #fff; }
+
+/* الأقسام الجديدة لزيادة الطول */
+.visual-gallery { height: 80vh; display: flex; align-items: center; padding: 5%; gap: 50px; background: #080808; }
+.gallery-item { flex: 1; height: 100%; background-size: cover; background-position: center; border: 1px solid #222; }
+.gallery-info { flex: 1; }
+.gallery-info h2 { font-size: 3.5rem; margin-bottom: 20px; color: var(--gold); }
+
+.product-wall { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 30px; padding: 5%; }
+.p-card { background: var(--card-bg); padding: 40px; border: 1px solid #1a1a1a; transition: 0.4s; }
+.p-card:hover { border-color: var(--gold); transform: translateY(-10px); }
+
+.global-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.8); z-index: 1500; }

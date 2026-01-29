@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EXCELLENCE | الفخامة المطلقة</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="cursor"></div>
+
+    <nav class="nav-bar">
+        <div class="nav-inner">
+            <div class="logo">E<span>X</span></div>
+            <div class="nav-links">
+                <a href="#home">الرئيسية</a>
+                <a href="#store">المتجر</a>
+                <a href="#experience">التجربة</a>
+            </div>
+            <div class="cart-portal" id="cartTrigger">
+                <span class="cart-text">الحقيبة</span>
+                <span id="cartCount">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-section">
+        <div class="hero-bg-text">LUXURY</div>
+        <div class="hero-content">
+            <h1 class="main-title">جوهر <br><span>الأناقة الرقمية</span></h1>
+            <p class="hero-subtitle">حيث تلتقي التكنولوجيا بالفن لترسم ملامح مستقبلك.</p>
+            <button class="btn-prime" onclick="scrollToSection('store')">
+                <span>استكشف المجموعة</span>
+                <i class="fa-solid fa-arrow-left"></i>
+            </button>
+        </div>
+    </section>
+
+    <section id="experience" class="feature-section">
+        <div class="feat-row">
+            <div class="feat-box"><span class="feat-num">01</span><h3>دقة التنفيذ</h3><p>معايير عالمية تضمن لك التفرد الكامل.</p></div>
+            <div class="feat-box active"><span class="feat-num">02</span><h3>دعم استثنائي</h3><p>فريقنا متاح لخدمتك بأسلوب راقٍ.</p></div>
+            <div class="feat-box"><span class="feat-num">03</span><h3>توصيل ذكي</h3><p>نظام لوجستي متطور يضمن الأمان والسرعة.</p></div>
+        </div>
+    </section>
+
+    <section class="visual-gallery">
+        <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=1000')"></div>
+        <div class="gallery-info">
+            <h2>تصاميم بلا حدود</h2>
+            <p>نحن لا نبيع المنتجات فقط، نحن نصنع أسلوب حياة يعبر عن طموحك.</p>
+        </div>
+    </section>
+
+    <section id="store" class="gallery-section">
+        <h2 class="gallery-title">المجموعة المختارة</h2>
+        <div class="product-wall" id="productGrid"></div>
+    </section>
+
+    <section class="quote-section">
+        <div class="quote-container">
+            <i class="fa-solid fa-quote-right"></i>
+            <p class="quote-text">"ليست مجرد سلع، إنها تجربة تعيد تعريف مفهوم الفخامة."</p>
+            <span class="quote-author">ـ مجلة فوربس للتقنية</span>
+        </div>
+    </section>
+
+    <div class="side-drawer" id="cartDrawer">
+        <div class="drawer-header">
+            <h3>حقيبة التسوق</h3>
+            <button id="closeDrawer" class="close-btn-styled">&times;</button>
+        </div>
+        <div class="drawer-body" id="cartItems">
+            <div class="empty-msg">الحقيبة بانتظار اختياراتك الفاخرة..</div>
+        </div>
+        <div class="drawer-footer">
+            <div class="total-row"><span>المجموع</span><span id="totalAmount">0 $</span></div>
+            <button class="btn-checkout">إتمام الطلب الآن</button>
+        </div>
+    </div>
+
+    <div class="global-overlay" id="overlay"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
